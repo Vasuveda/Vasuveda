@@ -1,6 +1,4 @@
 - 👋 Hi, I’m @Vasudeva
-- 👀 I’m interested in blockchain development
-- 🌱 Perpetually learning
 - 📫 How to reach me: "where everybody knows your name"
 
 <!---
